@@ -7,7 +7,7 @@ ORGANZACION INICIAL:
 
 DECISIONES FINALES 4 ARCHIVOD:
 
-CARTA(VALOR, NUMERO, BARAJA COMPLETA (IMPRIMIR BARAJA) Metodos( Imprimir, cambiar baraja , ))
+CARTA(VALOR, PALO, BARAJA COMPLETA (IMPRIMIR BARAJA) Metodos( Imprimir, cambiar baraja , ))
 
 JUGADOR(NOMBRE, SALDO, LLAMAMOS A CARTA, metodos( imprimir, crear crupier,  ) )
 
