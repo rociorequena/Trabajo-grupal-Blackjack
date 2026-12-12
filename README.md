@@ -48,6 +48,10 @@ BLACKJACK
       NO SE MEZCLAN NI BARAJAN SE REPITE LA MATRIZ SOLO CAMBIAN LOS NUMEROS DE LAS CARTAS Y UNA VEZ USADAS ESAS CARTAS LOS VALORES PASAN A PONERSE AL FINAL DE LA MISMA MATRIZ.
 
     
-        
+
+   12/12/2026 - Miguel  Cambio 1.0
+      -Se ha creado la baraja en la clase Carta 
+      -Se ha añadido el metodo (crearBaraja , imprimirBaraja)
+      Con sus respectivos comentarios.
     
 
