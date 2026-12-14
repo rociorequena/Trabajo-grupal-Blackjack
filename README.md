@@ -58,5 +58,10 @@ BLACKJACK
    12/12/2026 - Miguel Cambio 1.2
       -Se añadio el metodo revolver cartas 
       -se añadio Un metodo que devuelve el valor de cada carta( incompleto)
+
+   14/12/2026 - Rocío 1er cambio (primeras horas)
+      -Se ha creado la estructura inicial de la clase Jugador (nombre, saldo y vector mano)
+      -Se han añadido constructores, get/set, crearCrupier, recibirCarta, limpiarMano e imprimir
+      (pendiente integrar el calculo de puntos y carta oculta cuando se complete Carta)
     
 
