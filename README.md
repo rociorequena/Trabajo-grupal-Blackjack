@@ -122,5 +122,10 @@ BLACKJACK
    -Se ha añadido en contenido en e Readme(Forma del menu (abierto a cambios) y descripcion de los metodos de la clase BlackJack)
 
    14/12/2026 - Rocio cambios en jugador añadiendo carta en jugador y puliendo el código
+
+   14/12/2026 - Rocío Cambio jugador y carta.
+      -En Carta.java se han añadido los metodos getCarta y pasarAlFinal (para leer la carta desde Jugador y pasar las cartas usadas al final del vector)
+      -En Jugador.java se ha conectado con Carta mediante robarCarta y se han detallado todos los comentarios de la clase
+      (pendiente implementar el juego y el menu en Black_Jack.java)
     
 
