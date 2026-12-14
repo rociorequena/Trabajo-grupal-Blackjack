@@ -127,5 +127,9 @@ BLACKJACK
       -En Carta.java se han añadido los metodos getCarta y pasarAlFinal (para leer la carta desde Jugador y pasar las cartas usadas al final del vector)
       -En Jugador.java se ha conectado con Carta mediante robarCarta y se han detallado todos los comentarios de la clase
       (pendiente implementar el juego y el menu en Black_Jack.java)
+
+      14/12/2026 . Rocio empiezo a hacer Blac_Jack.java
+
+      
     
 
