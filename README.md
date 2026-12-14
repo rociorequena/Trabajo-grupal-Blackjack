@@ -46,9 +46,58 @@ BLACKJACK
       
    G) BARAJA ENTRE RONDAS Y MEZCLA
       NO SE MEZCLAN NI BARAJAN SE REPITE LA MATRIZ SOLO CAMBIAN LOS NUMEROS DE LAS CARTAS Y UNA VEZ USADAS ESAS CARTAS LOS VALORES PASAN A PONERSE AL FINAL DE LA MISMA MATRIZ.
-      
 
-    
+3. FORMA DEL MENU (puede cambiar)
+         -MENU-
+
+   Iniciar Partida.
+      -----------
+      Saldo disponible: ?? (muestra el saldo que tiene a la misma vez que le pide la apuesta)
+      
+      Cantidad que de la apuesta:
+      -----------
+         -Empieza Partida-(pantalla después de añadir una apuesta válida)
+         Crupier reparte.
+            -Cartas "Jugador"
+            -Cartas "Crupier"(solo enseña una)
+         ------------
+         (Opciones )
+         -Pedir
+            Aumenta en uno las cartas del Jugador
+         -Plantarse
+            El crupier se reparte o muestra sus cartas
+         --------------
+         El ganador es:??
+            o
+         Ha sido un Empate.
+
+   Salir.
+
+
+4. Clase BlackJack (descripcion de métodos)
+   Metodo pedir.
+   -Jugador añadira a su mano una carta de la baraja.
+
+   Metodo Repartir.
+   -El crupier repartira 2 cartas al jugador
+   -El crupier se repartira 2 cartas(una oculta, falta metodo(ocultar carta o mano (boolean o simplemente no decir su carta)))
+
+   Método Plantarse.
+   -En un menu 
+
+   Método Suma de Cartas(valores).
+   -atributo que suma los valores del jugador o crupier
+
+   Método Gana o Pierde.
+   -Si gana, se devuelve el doble de la apuesta y se aumenta el saldo.
+   -Si pierde, no se devuelve nada. y se resta el saldo.
+   -Empate , no se cambia nada o se devuelve la cantidad de apuesta a saldo
+
+
+
+
+
+   # Cambios 
 
    12/12/2026 - Miguel  Cambio 1.0
       -Se ha creado la baraja en la clase Carta 
@@ -68,5 +117,8 @@ BLACKJACK
    -Clase Carta completa(el método  valorCarta completo)
    -El As vale por defecto 11, crear un método para cambiarlo según la suma.
    -Se ha eliminado la clase Partida
+
+   14/12/2026 - Miguel Cambio 1.4 (Clase Programación)
+   -Se ha añadido en contenido en e Readme(Forma del menu (abierto a cambios) y descripcion de los metodos de la clase BlackJack)
     
 
