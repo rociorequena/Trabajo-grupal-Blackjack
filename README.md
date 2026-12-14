@@ -120,5 +120,7 @@ BLACKJACK
 
    14/12/2026 - Miguel Cambio 1.4 (Clase Programación)
    -Se ha añadido en contenido en e Readme(Forma del menu (abierto a cambios) y descripcion de los metodos de la clase BlackJack)
+
+   14/12/2026 - Rocio cambios en jugador añadiendo carta en jugador y puliendo el código
     
 
