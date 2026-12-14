@@ -63,5 +63,10 @@ BLACKJACK
       -Se ha creado la estructura inicial de la clase Jugador (nombre, saldo y vector mano)
       -Se han añadido constructores, get/set, crearCrupier, recibirCarta, limpiarMano e imprimir
       (pendiente integrar el calculo de puntos y carta oculta cuando se complete Carta)
+
+   14/12/2026 - Miguel Cambio 1.3 (Clase Programación)
+   -Clase Carta completa(el método  valorCarta completo)
+   -El As vale por defecto 11, crear un método para cambiarlo según la suma.
+   -Se ha eliminado la clase Partida
     
 
