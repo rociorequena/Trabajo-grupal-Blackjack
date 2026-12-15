@@ -130,6 +130,8 @@ BLACKJACK
 
       14/12/2026 . Rocio empiezo a hacer Blac_Jack.java
 
-      
+      15/12/2026 - Rocío actualizaciones de black_jack.java
+      -Añadidos en Black_Jack.java los metodos ajustarAs (As 11 o 1), sumaCartas, pedir, repartir y pedirApuesta
+      (pendiente añadir plantarse, ganaOPierde, el menu principal y el main)
     
 
