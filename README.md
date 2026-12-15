@@ -134,4 +134,6 @@ BLACKJACK
       -Añadidos en Black_Jack.java los metodos ajustarAs (As 11 o 1), sumaCartas, pedir, repartir y pedirApuesta
       (pendiente añadir plantarse, ganaOPierde, el menu principal y el main)
     
-
+   15/12/2026 - Rocío Cambio 1.7
+      -Completada la clase Black_Jack.java con plantarse (crupier hasta 17), ganaOPierde, jugarRonda, iniciarMenu y main
+      -Aplicadas todas las reglas acordadas (apuesta previa, carta oculta aleatoria del crupier, As 1/11 y fin al quedarse sin saldo)
